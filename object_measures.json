@@ -38,5 +38,15 @@
         "object_id": "YgWpzjv",
         "object_title": "",
         "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "FvWGgR",
+        "measure_index": 2,
+        "object_id": "YgWpzjv",
+        "object_title": "",
+        "object_type": "sn-table"
     }
 ]
