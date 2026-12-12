@@ -3,7 +3,56 @@ DEVFULFILLED METADATA EXPORT
 
 Project: 
 Exported By: Richard J Pearce
-Exported At: 2026-10-08 14:02:59
+Exported At: 2026-12-12 15:05:17
+
+RELEASE DETAILS
+===============
+
+Title: Sales Demo Dashboard Insights
+Version: 5
+Release URL: https://devfulfilled.com/account/edit-release-cycle.php?release_id=6&project_id=1
+Description:
+This release improves the Sales Demo Dashboard by adding clearer release visibility and a new sales performance metric for segment analysis.
+
+Changes
+- Added a version control/release information sheet so users can see the current dashboard version, go-live date, release history, and plain-language notes about what changed in each release.
+- Added Average Sale Amount by segment to the Summary sheet, calculated as total sales amount divided by number of sales for each segment.
+- Made Average Sale Amount available as a reusable master measure and formatted it consistently with other sales amount values.
+
+LINKED JIRA ISSUES
+==================
+
+Issue: QD-29
+URL: https://devfulfilled.atlassian.net/browse/QD-29
+Title: Sales Demo Application - Add in version control sheet
+Description:
+User story
+As a Sales Demo dashboard user, I want to see which version I’m using and what changed in each release so I can understand how updates affect the reports and figures I rely on.
+Acceptance criteria
+Current version — Given I open the dashboard, when I view the release information, then I can see the current version and when it went live.
+
+What changed — Given I select a release, when I read its notes, then I can see in plain language what was added, changed, or removed.
+
+Impact on my work — Given a release changes how a sales figure is calculated or displayed, when I read the release notes, then I can see which figure is affected and what the change means for me.
+
+Previous releases — Given the dashboard has been updated more than once, when I open the release history, then I can browse previous versions and see when each change was introduced.
+
+Issue: QD-30
+URL: https://devfulfilled.atlassian.net/browse/QD-30
+Title: Add Average Sale Amount by segment to the Sales Demo Dashboard
+Description:
+User story
+As a user of the Sales Demo Dashboard, I want to see the average sale amount for each segment on the Summary sheet so I can compare typical sale values across segments.
+Acceptance criteria
+Summary sheet — When I open the Summary sheet, the existing straight table includes an Average Sale Amount column for each segment.
+
+Calculation — For each segment, the measure shows total sales amount divided by the number of sales in that segment.
+
+Selections — When I apply dashboard filters, the measure recalculates using the sales included in my selections.
+
+Formatting — The measure uses the same currency format as the other sales amounts on the Summary sheet.
+
+Master measure — Average Sale Amount is available as a reusable master measure, and the straight table uses that master measure.
 
 FILES EXPORTED
 ==============
@@ -28,4 +77,11 @@ deep-scan/objects/a5c5c620-2878-48c5-8f5b-b713ccce462b.json
 deep-scan/objects/b0eba877-a46e-41b2-b851-9f1586aefd01.json
 deep-scan/objects/b2b4a84b-5837-4350-bb75-e7321a9a896e.json
 deep-scan/objects/cQaUX.json
+deep-scan/objects/CnJmUb.json
 deep-scan/objects/YgWpzjv.json
+
+SECTIONS WITH NO DATA RETURNED
+==============================
+
+bookmarks.txt
+master_visualisations.txt
