@@ -1,0 +1,451 @@
+{
+    "object_id": "CnJmUb",
+    "object_type": "sn-table",
+    "properties": {
+        "accessibleHeader": false,
+        "chartExploration": {
+            "menuVisibility": "auto"
+        },
+        "columns": null,
+        "components": [
+            {
+                "key": "general"
+            },
+            {
+                "content": {
+                    "hoverEffect": false,
+                    "rowHeight": 8
+                },
+                "grid": {
+                    "zebraStripes": {
+                        "background": {
+                            "odd": {
+                                "alpha": 1,
+                                "color": "#edfff6",
+                                "index": -1
+                            }
+                        },
+                        "color": {
+                            "odd": {
+                                "alpha": 1,
+                                "color": "#000000",
+                                "index": 15
+                            }
+                        },
+                        "show": true
+                    }
+                },
+                "key": "theme"
+            }
+        ],
+        "disableNavMenu": false,
+        "enableChartExploration": false,
+        "filter": null,
+        "footnote": "",
+        "hideHeader": false,
+        "multiline": {
+            "wrapTextInCells": true,
+            "wrapTextInHeaders": true
+        },
+        "qHyperCubeDef": {
+            "qCalcCond": [],
+            "qCalcCondition": {
+                "qCond": [],
+                "qMsg": []
+            },
+            "qColumnOrder": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "qDimensions": [
+                {
+                    "qAttributeDimensions": [],
+                    "qAttributeExpressions": [],
+                    "qCalcCond": [],
+                    "qCalcCondition": {
+                        "qCond": [],
+                        "qMsg": []
+                    },
+                    "qDef": {
+                        "autoSort": false,
+                        "cId": "10i040f0o0g0h",
+                        "columnWidth": {
+                            "percentage": "20",
+                            "pixels": 168.16668701171875,
+                            "type": "pixels"
+                        },
+                        "headerColor": {
+                            "background": "",
+                            "foreground": ""
+                        },
+                        "othersLabel": "Others",
+                        "qActiveField": 0,
+                        "qFieldDefs": [
+                            "release_version"
+                        ],
+                        "qFieldLabels": [
+                            "Version"
+                        ],
+                        "qGrouping": "N",
+                        "qNumberPresentations": [],
+                        "qSortCriterias": [
+                            {
+                                "qExpression": [],
+                                "qSortByAscii": 1,
+                                "qSortByLoadOrder": 1,
+                                "qSortByNumeric": -1
+                            }
+                        ],
+                        "representation": {
+                            "imageBox": {
+                                "width": 24
+                            },
+                            "imageLabel": "",
+                            "imagePosition": "topCenter",
+                            "imageSetting": "label",
+                            "imageSize": "fitHeight",
+                            "imageUrl": "",
+                            "linkUrl": "",
+                            "type": "text",
+                            "urlLabel": "",
+                            "urlPosition": "dimension"
+                        },
+                        "textAlign": {
+                            "align": "left",
+                            "auto": true
+                        }
+                    },
+                    "qOtherLabel": {
+                        "qv": "Others"
+                    },
+                    "qOtherTotalSpec": {
+                        "qApplyEvenWhenPossiblyWrongResult": true,
+                        "qForceBadValueKeeping": true,
+                        "qOtherCounted": {
+                            "qv": "10"
+                        },
+                        "qOtherLimit": {
+                            "qv": "0"
+                        },
+                        "qOtherLimitMode": "OTHER_GE_LIMIT",
+                        "qOtherMode": "OTHER_OFF",
+                        "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                        "qReferencedExpression": [],
+                        "qTotalMode": "TOTAL_OFF"
+                    },
+                    "qTotalLabel": {
+                        "qv": "Subtotals"
+                    }
+                },
+                {
+                    "qAttributeDimensions": [],
+                    "qAttributeExpressions": [],
+                    "qCalcCond": [],
+                    "qCalcCondition": {
+                        "qCond": [],
+                        "qMsg": []
+                    },
+                    "qDef": {
+                        "autoSort": true,
+                        "cId": "10e0f0b0a0i0f",
+                        "columnWidth": {
+                            "percentage": "20",
+                            "pixels": 213.83335367838527,
+                            "type": "pixels"
+                        },
+                        "headerColor": {
+                            "background": "",
+                            "foreground": ""
+                        },
+                        "othersLabel": "Others",
+                        "qActiveField": 0,
+                        "qFieldDefs": [
+                            "deployed_at"
+                        ],
+                        "qFieldLabels": [
+                            "Deployed"
+                        ],
+                        "qGrouping": "N",
+                        "qNumberPresentations": [],
+                        "qSortCriterias": [
+                            {
+                                "qExpression": [],
+                                "qSortByAscii": 1,
+                                "qSortByLoadOrder": 1,
+                                "qSortByNumeric": 1
+                            }
+                        ],
+                        "representation": {
+                            "imageBox": {
+                                "width": 24
+                            },
+                            "imageLabel": "",
+                            "imagePosition": "topCenter",
+                            "imageSetting": "label",
+                            "imageSize": "fitHeight",
+                            "imageUrl": "",
+                            "linkUrl": "",
+                            "type": "text",
+                            "urlLabel": "",
+                            "urlPosition": "dimension"
+                        },
+                        "textAlign": {
+                            "align": "left",
+                            "auto": true
+                        }
+                    },
+                    "qOtherLabel": {
+                        "qv": "Others"
+                    },
+                    "qOtherTotalSpec": {
+                        "qApplyEvenWhenPossiblyWrongResult": true,
+                        "qForceBadValueKeeping": true,
+                        "qOtherCounted": {
+                            "qv": "10"
+                        },
+                        "qOtherLimit": {
+                            "qv": "0"
+                        },
+                        "qOtherLimitMode": "OTHER_GE_LIMIT",
+                        "qOtherMode": "OTHER_OFF",
+                        "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                        "qReferencedExpression": [],
+                        "qTotalMode": "TOTAL_OFF"
+                    },
+                    "qTotalLabel": {
+                        "qv": "Subtotals"
+                    }
+                },
+                {
+                    "qAttributeDimensions": [],
+                    "qAttributeExpressions": [],
+                    "qCalcCond": [],
+                    "qCalcCondition": {
+                        "qCond": [],
+                        "qMsg": []
+                    },
+                    "qDef": {
+                        "autoSort": true,
+                        "cId": "10h07060o0o05",
+                        "columnWidth": {
+                            "percentage": "20",
+                            "pixels": 357.3333536783855,
+                            "type": "pixels"
+                        },
+                        "headerColor": {
+                            "background": "",
+                            "foreground": ""
+                        },
+                        "othersLabel": "Others",
+                        "qActiveField": 0,
+                        "qFieldDefs": [
+                            "release_name"
+                        ],
+                        "qFieldLabels": [
+                            "Release Title"
+                        ],
+                        "qGrouping": "N",
+                        "qNumberPresentations": [],
+                        "qSortCriterias": [
+                            {
+                                "qExpression": [],
+                                "qSortByAscii": 1,
+                                "qSortByLoadOrder": 1,
+                                "qSortByNumeric": 1
+                            }
+                        ],
+                        "representation": {
+                            "imageBox": {
+                                "width": 24
+                            },
+                            "imageLabel": "",
+                            "imagePosition": "topCenter",
+                            "imageSetting": "label",
+                            "imageSize": "fitHeight",
+                            "imageUrl": "",
+                            "linkUrl": "",
+                            "type": "text",
+                            "urlLabel": "",
+                            "urlPosition": "dimension"
+                        },
+                        "textAlign": {
+                            "align": "left",
+                            "auto": true
+                        }
+                    },
+                    "qOtherLabel": {
+                        "qv": "Others"
+                    },
+                    "qOtherTotalSpec": {
+                        "qApplyEvenWhenPossiblyWrongResult": true,
+                        "qForceBadValueKeeping": true,
+                        "qOtherCounted": {
+                            "qv": "10"
+                        },
+                        "qOtherLimit": {
+                            "qv": "0"
+                        },
+                        "qOtherLimitMode": "OTHER_GE_LIMIT",
+                        "qOtherMode": "OTHER_OFF",
+                        "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                        "qReferencedExpression": [],
+                        "qTotalMode": "TOTAL_OFF"
+                    },
+                    "qTotalLabel": {
+                        "qv": "Subtotals"
+                    }
+                },
+                {
+                    "qAttributeDimensions": [],
+                    "qAttributeExpressions": [],
+                    "qCalcCond": [],
+                    "qCalcCondition": {
+                        "qCond": [],
+                        "qMsg": []
+                    },
+                    "qDef": {
+                        "autoSort": true,
+                        "cId": "10i0j06030g0u",
+                        "columnWidth": {
+                            "percentage": "20",
+                            "pixels": "200",
+                            "type": "auto"
+                        },
+                        "headerColor": {
+                            "background": "",
+                            "foreground": ""
+                        },
+                        "othersLabel": "Others",
+                        "qActiveField": 0,
+                        "qFieldDefs": [
+                            "release_description"
+                        ],
+                        "qFieldLabels": [
+                            "Release Description"
+                        ],
+                        "qGrouping": "N",
+                        "qNumberPresentations": [],
+                        "qSortCriterias": [
+                            {
+                                "qExpression": [],
+                                "qSortByAscii": 1,
+                                "qSortByLoadOrder": 1,
+                                "qSortByNumeric": 1
+                            }
+                        ],
+                        "representation": {
+                            "imageBox": {
+                                "width": 24
+                            },
+                            "imageLabel": "",
+                            "imagePosition": "topCenter",
+                            "imageSetting": "label",
+                            "imageSize": "fitHeight",
+                            "imageUrl": "",
+                            "linkUrl": "",
+                            "type": "text",
+                            "urlLabel": "",
+                            "urlPosition": "dimension"
+                        },
+                        "textAlign": {
+                            "align": "left",
+                            "auto": true
+                        }
+                    },
+                    "qOtherLabel": {
+                        "qv": "Others"
+                    },
+                    "qOtherTotalSpec": {
+                        "qApplyEvenWhenPossiblyWrongResult": true,
+                        "qForceBadValueKeeping": true,
+                        "qOtherCounted": {
+                            "qv": "10"
+                        },
+                        "qOtherLimit": {
+                            "qv": "0"
+                        },
+                        "qOtherLimitMode": "OTHER_GE_LIMIT",
+                        "qOtherMode": "OTHER_OFF",
+                        "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                        "qReferencedExpression": [],
+                        "qTotalMode": "TOTAL_OFF"
+                    },
+                    "qTotalLabel": {
+                        "qv": "Subtotals"
+                    }
+                }
+            ],
+            "qDynamicScript": [],
+            "qExpansionState": [],
+            "qInitialDataFetch": [
+                {
+                    "qHeight": 100,
+                    "qLeft": 0,
+                    "qTop": 0,
+                    "qWidth": 50
+                }
+            ],
+            "qInterColumnSortOrder": [
+                0,
+                1,
+                3,
+                2
+            ],
+            "qLayoutExclude": {
+                "allColumnOrder": {
+                    "10e0f0b0a0i0f": 1,
+                    "10h07060o0o05": 2,
+                    "10i040f0o0g0h": 0,
+                    "10i0j06030g0u": 3
+                },
+                "qHyperCubeDef": {
+                    "qCalcCond": [],
+                    "qCalcCondition": {
+                        "qCond": [],
+                        "qMsg": []
+                    },
+                    "qColumnOrder": [],
+                    "qDimensions": [],
+                    "qDynamicScript": [],
+                    "qExpansionState": [],
+                    "qInitialDataFetch": [],
+                    "qInterColumnSortOrder": [],
+                    "qMaxStackedCells": 5000,
+                    "qMeasures": [],
+                    "qMode": "S",
+                    "qNoOfLeftDims": -1,
+                    "qPseudoDimPos": -1,
+                    "qReductionMode": "N",
+                    "qTitle": []
+                }
+            },
+            "qMaxStackedCells": 5000,
+            "qMeasures": [],
+            "qMode": "S",
+            "qNoOfLeftDims": -1,
+            "qPseudoDimPos": -1,
+            "qReductionMode": "N",
+            "qTitle": []
+        },
+        "qInfo": {
+            "qId": "CnJmUb",
+            "qType": "sn-table"
+        },
+        "qMetaDef": [],
+        "showDetails": true,
+        "showDetailsExpression": false,
+        "showTitles": true,
+        "subtitle": "",
+        "title": "",
+        "totals": {
+            "label": "Totals",
+            "position": "noTotals",
+            "show": true
+        },
+        "usePagination": false,
+        "version": "\"6.90.0\"",
+        "visualization": "sn-table"
+    }
+}
