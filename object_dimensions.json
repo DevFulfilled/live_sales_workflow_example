@@ -1,6 +1,62 @@
 [
     {
         "dimension_index": 0,
+        "field_defs": [
+            "release_version"
+        ],
+        "field_labels": [
+            "Version"
+        ],
+        "is_master_item": false,
+        "library_id": null,
+        "object_id": "CnJmUb",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "dimension_index": 1,
+        "field_defs": [
+            "deployed_at"
+        ],
+        "field_labels": [
+            "Deployed"
+        ],
+        "is_master_item": false,
+        "library_id": null,
+        "object_id": "CnJmUb",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "dimension_index": 2,
+        "field_defs": [
+            "release_name"
+        ],
+        "field_labels": [
+            "Release Title"
+        ],
+        "is_master_item": false,
+        "library_id": null,
+        "object_id": "CnJmUb",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "dimension_index": 3,
+        "field_defs": [
+            "release_description"
+        ],
+        "field_labels": [
+            "Release Description"
+        ],
+        "is_master_item": false,
+        "library_id": null,
+        "object_id": "CnJmUb",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "dimension_index": 0,
         "field_defs": [],
         "field_labels": [],
         "is_master_item": true,
