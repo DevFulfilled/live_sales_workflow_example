@@ -124,4 +124,83 @@ WHILE $(vMinDate) + IterNo() - 1 <= $(vMaxDate);
 
 LET vMinDate =;
 LET vMaxDate =;
+///$tab Release History
+
+LIB CONNECT TO 'Development Space:REST_GET_httpsdevfulfilled.comapipublicv1releases';
+
+RestConnectorMasterTable:
+SQL SELECT 
+	"__KEY_root",
+	(SELECT 
+		"__KEY_data",
+		"__FK_data",
+		(SELECT 
+			"created_date",
+			"deployed_at",
+			"overall_score",
+			"project_id",
+			"qlik_app_description",
+			"qlik_app_id",
+			"qlik_app_name",
+			"release_description",
+			"release_id",
+			"release_name",
+			"release_version",
+			"status_code",
+			"status_name",
+			"__FK_releases"
+		FROM "releases" FK "__FK_releases")
+	FROM "data" PK "__KEY_data" FK "__FK_data")
+FROM JSON (wrap on) "root" PK "__KEY_root";
+
+
+
+LET vAppName = DocumentTitle();
+LET vAppId = DocumentName();
+TRACE Current app name is $(vAppName) and the ID is $(vAppId);
+
+
+[releases]:
+LOAD 	
+	[created_date],
+	[deployed_at],
+	[overall_score],
+	[project_id],
+	[qlik_app_description],
+	[qlik_app_id],
+	[qlik_app_name],
+	[release_description],
+	[release_id],
+	[release_name],
+	[release_version],
+	[status_code],
+	[status_name],
+	[__FK_releases] AS [__KEY_data]
+RESIDENT RestConnectorMasterTable
+WHERE NOT IsNull([__FK_releases])
+and status_name='Deployed'
+and (qlik_app_name='$(vAppName)' or qlik_app_id='$(vAppId)');
+
+
+DROP TABLE RestConnectorMasterTable;
+
+Exit Script;
+
+
+///$tab Release History Old
+
+
+ReleaseHistory:
+LOAD
+    Version,
+    Date(Date#(Deployed, 'YYYY-MM-DD'), 'YYYY-MM-DD') AS Deployed,
+    [Release Title],
+    Release_description
+INLINE [
+Version, Deployed, Release Title, Release_description
+4, 2026-12-09, calendar stuff, put calendar in. sort order fixed 
+3, , more tidy up, hid the key fields. changed files again. added a dimension
+2, , csv fixes, changed some file names and sorted a few dates. hid some ids
+1, , first one, got the sales app going
+];
 
